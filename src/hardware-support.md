@@ -4,6 +4,19 @@ There are billions of devices with hundreds of models and architectures in the w
 
 Have a look at the [HARDWARE.md](https://gitlab.redox-os.org/redox-os/redox/-/blob/master/HARDWARE.md) document to see all tested computers.
 
+## ARMv7 development status
+
+Redox ARMv7-A / AArch32 support is under active development, initially targeting
+the Allwinner H3 / Cortex-A7 Orange Pi One. It is **not yet listed as a supported
+architecture or a verified hardware configuration**. The board-specific bring-up
+plan, QEMU-first validation stages, and component inventory are documented in
+[Working with ARMv7](./armv7.md).
+
+Do not treat a source fork or a successful cross-compilation as a hardware
+compatibility report. Record QEMU and physical-board results separately, and
+only update the supported hardware list after the relevant tests have actually
+passed.
+
 ## CPU Requirements
 
 The following requirements are mandatory to make Redox work, non-x86 CPUs have equivalents for them.
