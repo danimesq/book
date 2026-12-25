@@ -85,6 +85,8 @@ that the components are already ported or working on ARMv7.
 | Orbital terminal | [danimesq/orbterm](https://github.com/danimesq/orbterm) | Validate terminal, event, rendering, font, and input paths. |
 | Crypto library | [danimesq/ring](https://github.com/danimesq/ring) | ARM/ARMv7 assembly exists; validate the Redox cross-build and runtime crypto tests. |
 | Desktop resources | [danimesq/orbdata](https://github.com/danimesq/orbdata) | No CPU-specific code port is identified; validate resource packaging, paths, and display scaling. |
+| Redox logo and icon artwork | [danimesq/assets](https://github.com/danimesq/assets) | Architecture-independent artwork; validate packaging/rendering. The launcher's installed start icon is supplied by orbdata. |
+| OrbTk branding and screenshots | [danimesq/orbtk-assets](https://github.com/danimesq/orbtk-assets) | No AArch32 code port; confirm asset provenance/license before redistribution. |
 
 ### Related components
 
