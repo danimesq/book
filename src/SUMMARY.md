@@ -94,6 +94,7 @@
   - [VirtIO-FS Shared Directories](./virtio-fs.md)
   - [Cloud Hypervisor](./cloud-hypervisor.md)
   - [Working with ARM64](./aarch64.md)
+  - [Working with ARMv7 (AArch32)](./armv7.md)
   - [Troubleshooting the Build](./troubleshooting.md)
   - [Build Process](./build-phases.md)
 

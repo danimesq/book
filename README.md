@@ -2,6 +2,17 @@
 
 This is the **Redox OS** book, which explain (almost) everything about Redox: design, philosophy, how it works, how you can contribute, how to deploy Redox, and much more.
 
+## Related repositories
+
+The book documents the operating system; the build system and its package recipes live in a separate repository:
+
+| Project | Repository | Purpose |
+|---|---|---|
+| Redox Build System | [danimesq/redox](https://github.com/danimesq/redox) | Build orchestration, package recipes, and operating-system integration. |
+| The Redox Book | [danimesq/book](https://github.com/danimesq/book) | This documentation project. |
+
+This is a short pointer list, not a complete inventory of the Redox ecosystem. See the [Redox Build System's ecosystem table](https://github.com/danimesq/redox#ecosystem) for a broader, intentionally evolving repository list.
+
 ## Development
 
 We use [mdBook](https://github.com/rust-lang/mdBook), a Rust tool to create web books from Markdown.

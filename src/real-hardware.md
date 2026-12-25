@@ -10,6 +10,17 @@ On some computers, hardware incompatibilities, e.g. disk driver issues, can slow
 
 The current ISO image uses a bootloader to load the filesystem into memory (*livedisk*) and emulates a hard drive. You can use the system in this mode without installing. Although its use of memory is inefficient, it is fully functional and does not require changes to your device. The ISO image is a great way to try out Redox on real hardware. 
 
+## ARMv7 board development
+
+The Orange Pi One / Allwinner H3 is an ARMv7 development target with a
+board-specific SD-card boot path. It does not use the x86_64 live ISO
+instructions below. ARMv7 images must be built and validated for the board's
+boot layout and devices.
+
+See [Working with ARMv7](./armv7.md) for the current development scope. The
+Orange Pi One must not be considered supported hardware until a physical boot
+and the relevant system tests have been recorded in the hardware reports.
+
 ## Creating a Bootable USB Drive
 
 ### Download an Compressed ISO Image
